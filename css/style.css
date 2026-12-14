@@ -1,0 +1,104 @@
+/*正式样式*/
+p{
+    font-family: 宋体;
+    color: rgb(245,159,79);
+}
+
+/*故事标题的样式 */
+
+
+/*导航样式 */
+nav ul li{
+    float:left;
+    margin: 2px;
+    padding: 0px;
+    list-style-type: none;
+}
+
+nav ul{
+    float:left;
+    margin-left: 200px;
+    padding: 0px;
+}
+nav form{
+    float: right;
+    margin: 10px;
+    padding: 5px;
+}
+nav{
+    background-color: rgb(230, 111, 190);
+    height: 100px;
+    width: 100%;
+}
+
+h1,h2,h3{
+    font-family: "宋体";
+    line-height: 1.6;
+}
+
+p.note{
+    color:mediumpurple;
+}
+
+li.active{
+    background-color: aqua;
+}
+
+h2+p{
+    text-indent: 2em;
+}
+
+h2~p{
+    color: bisque;
+}
+
+.like-button{
+    color: rgb(234, 214, 188);
+    background-color: aquamarine;
+}
+
+.like-button:hover{
+    color: rgb(45, 49, 49);
+    background-color: blueviolet;
+}
+
+.like-button:active{
+    color: rgb(145, 11, 11);
+}
+
+input:focus{
+    outline: 2px solid salmon;
+    border-color: bisque;
+}
+
+li:first-child{
+    background-color: aquamarine;
+}
+
+li:nth-child(even){
+    background-color: antiquewhite;
+}
+
+li:nth-child(odd){
+    background-color: blanchedalmond;
+}
+
+input[type="text"]{
+    border: 1px solid thistle;
+}
+
+input[type="submit"]{
+    background-color: aquamarine;
+    color: greenyellow;
+}
+
+a[target="_blank"]{
+    color: palevioletred;
+}
+
+
+
+
+.author::before{
+    content: "作者：";
+}

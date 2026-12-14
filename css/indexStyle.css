@@ -1,0 +1,58 @@
+/*通配符选择器 */
+*{
+    text-align:center;
+    font-family: 宋体;
+}
+
+
+/*id选择器 */
+main{
+    height: 1000px;
+}
+
+#content{
+    background-color:#e461d1;
+    height:100%;
+    width:80%;
+    float:left;
+}
+
+#daily{
+    background-color:#5c9de6;
+    height:70%;
+    width:100%;
+    float:left;
+}
+
+#bibei{
+    background-color:#cd2975;
+    height:40%;
+    width:120%;
+    float:left;
+    padding-top: 50px;
+    padding-left:200px;
+}
+
+#menu{
+    background-color:rgb(123, 239, 239);
+    height:70%;
+    width:20%;
+    float:right;
+}
+
+#pic{
+    box-shadow: 10px 5px 5px pink;
+    border-style: dotted;
+}
+
+ button{
+    border: none;
+    border-radius:10px;
+    width: 80px;
+    height: 30px;
+    margin: 20px;
+}
+.partition{
+    color: antiquewhite;
+    background-color: aqua;
+}

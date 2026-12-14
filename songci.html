@@ -1,10 +1,47 @@
 <!DOCTYPE html> <!--申明是html5的文档-->
 <html>
     <head>
-        <title>古诗词网</title>
+        <title>古诗词</title>
+         <link href="css/style.css" rel="stylesheet" type="text/css" />
+         <link href="css/indexStyle.css" rel="stylesheet" type="text/css">
+        <style>
+            button{
+                color: bisque;
+                background-color: brown;
+                border: none;
+                border-radius: 10px;
+                width: 80px;
+                height: 30px;
+                margin:20px;
+            }
+
+            /*类选择器*/
+            .video-button{
+                color: antiquewhite;
+                background-color: brown;
+            }
+               /*导航样式 */
+            nav ul li{
+                float:left;
+                margin: 90px;
+                padding: 0px;
+            }
+
+            nav ul{
+                float:left;
+                margin-left: 90px;
+                padding: 0px;
+            }
+            nav form{
+                float: right;
+                margin: 10px;
+                padding: 5px;
+            }
+        </style>
     </head>
     <body>
         <header>
+            <p>古诗词</p>
             <img src="HTML1.jpg" width="1120px" height="400px" align="center">
         </header>
         <div align="center">
@@ -13,14 +50,23 @@
                     <a href="tangshi.html" target="_self">唐诗</a>
                     <a href="songci.html" target="_self">宋词</a>
                  </nav>
-                  <div>
-            </nav>
-        </div>
+                   <div>
+                    <form action="#" method="get">
+                <input type="text" name="search" placeholder="请输入搜索内容">
+                <button type="submit">搜索</button>
+                 </nav>
+                 </div>
         <main align="center">
              <h2>《春晓》</h2>
                     <h3>孟浩然</h3>
                     <p>春眠不觉晓，处处闻啼鸟。<br/>夜来风雨声，花落知多少。<sup>[1]</sup></p>
-              <video src="assets/chunxiao.mp4" width="600px" height="200px" controls></video>
+              <video src="assets/chunxiao.mp4" width="600px" height="200px" controls>
+              </video>
+              <p>
+                <button type="button">点赞</button>
+                <button type="button">转发</button>
+                <button type="button">收藏</button>
+              </p>
         <div>
                 <a href="assets/chunxiao.mp4" download="yonge2.mp4">点击放大春晓视频</a >
         </div>

@@ -2,33 +2,81 @@
 <html>
     <head>
         <title>古诗词网</title>
+        <link href="css/style.css" rel="stylesheet" type="text/css" />
+        <link href="css/indexStyle.css" rel="stylesheet" type="text/css">
+        <style>
+            /* 主导航链接的状态*/
+            a:link{
+                text-decoration: none;
+                color: black;
+            }
+
+            a:visited{
+                color:rgb(235 ,231 ,106);
+            }
+
+            a:hover{
+                color: red;
+            }
+
+            a:active{
+                outline: 2px solid red;
+            }
+    
+            header{
+                background-color: mediumorchid;
+                position: relative;
+            }
+            header p{
+                width: 200px;
+                position: absolute;
+                left: 20px;
+                top: 20px;
+            }
+            .help-button{
+                position: fixed;
+                bottom: 100px;
+                left: 50px;
+                width: 100px;
+                height: 100px;
+                border-radius: 50%;
+                background-color:pink;
+                background-image: url(assets/helper.jpg);
+                background-size: cover;
+            }
+        </style>
         <meta charset="utf-8">
     </head>
     <body>
         <header>
-            <img src="HTML1.jpg" width="1120px" height="400px" align="center">
-        </header>
-        <div align="center">
-            <nav aria-label="主导航">
-                    <a href="#">首页</a>
-                    <a href="tangshi.html" target="_self">唐诗</a>
-                    <a href="songci.html" target="_self">宋词</a>
-                 </nav>
-                 <form action="#" method="get">
-                    <input type="text" name="search" placeholder="请输入搜索内容">
-                    <button type="submit">搜索</button>
-                 </form>
-        </div>
-        <main align="center">
-           <div id="content" style="background-color:#fa70e5;height:100%;width:80%;float:left;" align="center">              
-                <div id="daily" style="background-color:#db60ae;height:70%;width:100%;float:left;" align="center"> 
-                     <h1>学古诗</h1>
+            <img src="HTML1.jpg" width="100%" height="400px">
+            <p>
+                <a href="login.html">登录</a>/<a href="register.html">注册</a>
+            </p>
+            <button class="help-button"></button>
+        </header>       
+        <nav aria-label="主导航">
+            <a >AI入口</a>
+            <ul>
+                <li><a href="#">首页</a></li>
+                <li><a href="tangshi.html" target="_self">唐诗</a></li>
+                <li><a href="songci.html" target="_self">宋词</a></li>   
+            </ul>    
+            <form action="#" method="get">
+                <input type="text" name="search" placeholder="请输入搜索内容">
+                <button type="submit">搜索</button>
+            </form>
+        </nav>
+        <main>
+            <div id="content">        
+                <div id="daily"> 
+                    <h1 style="color: red;font-family: 楷体;font-size: 40px;">学古诗</h1>
                     <h2>《春晓》</h2>
-                    <h3>孟浩然</h3>
+                    <h3 class="author">孟浩然</h3>
                     <p>春眠不觉晓，处处闻啼鸟。<br/>夜来风雨声，花落知多少。<sup>[1]</sup></p>
 
                     <h2>《咏鹅》</h2>
-                    <h3>骆宾王<small><sup>[2]</sup></small></h3>
+                    <h3 class="author">骆宾王<small><sup>[2]</sup></small></h3>
                     <p>鹅鹅鹅，曲项向天歌。<sup>[3]</sup><br/>白毛浮绿水，红掌拨清波。</p>
                     
                     <hr width="30%">
@@ -36,46 +84,46 @@
                     <p>2.骆宾王<b>（约619-约687年）</b>字观光，汉族，婺州义乌人（今浙江义乌）。唐初诗人，与王勃、杨炯、卢照邻合称<i>“初唐四杰”</i></p>
                     <p>3.这首诗描写了鹅的形态和动作，表达了作者对鹅的喜爱之情</p>
                 </div>
-                <div id="bibei" style="background-color:#efa4a4;height:70%;width:100%;float:left;" align="center">
-                    <table rules="rows">
+                <div id="bibei">
+                    <table>
                         <caption>古诗词必背50首</caption>
-                    <thead>
-                        <tr>
-                            <th>古诗名</th>
-                            <th>作者</th>
-                            <th>朝代</th>
-                            <th>推荐指数</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>《春晓》</td>
-                            <td>杜牧</td>
-                            <td>【唐】</td>
-                            <td>⭐</td>
-                        <tr>
-                            <td>《咏鹅》</td>
-                            <td>杜牧</td>
-                            <td>【唐】</td>
-                            <td>⭐⭐⭐</td>
-                        </tr>
-                        <tr>
-                            <td>《青玉安》</td>
-                            <td>辛弃疾</td>
-                            <td>【宋】</td>
-                            <td>⭐</td>
-                        </tr>
-                    </tbody>
-                    <tfoot>
-                        <tr>
-                            <td>总计50首，共2000字</td>
-                        </tr>
-                    </tfoot>
+                        <thead>
+                            <tr>
+                                <th>古诗名</th>
+                                <th>作者</th>
+                                <th>朝代</th>
+                                <th>推荐指数</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>《春晓》</td>
+                                <td>杜牧</td>
+                                <td>【唐】</td>
+                                <td>⭐</td>
+                            <tr>
+                                <td>《咏鹅》</td>
+                                <td>杜牧</td>
+                                <td>【唐】</td>
+                                <td>⭐⭐⭐</td>
+                            </tr>
+                            <tr>
+                                <td>《青玉安》</td>
+                                <td>辛弃疾</td>
+                                <td>【宋】</td>
+                                <td>⭐</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td>总计50首，共2000字</td>
+                            </tr>
+                        </tfoot>
                     </table>
                 </div>
             </div>
-            <div id="menu" style="background-color:#d33d3d;height:100%;width:20%;float:left;"> 
-                <h1>古诗词分类</h1>
+            <div id="menu">
+                <h3>古诗词分类</h3>
                 <ul>
                     <li>写花
                         <ul>
@@ -94,10 +142,10 @@
                         </ul>
                     </li>
                     <li>写鸟</li>
-                    <a  href="tangshi.html"> <li>写景</li></a>
+                    <a href="tangshi.html"> <li>写景</li></a>
                     <li>写人</li>
                 </ul>
-                <ol type="1" reversed>
+                <ol type="1" start="1">
                         <li>先秦</li>
                         <li>两汉</li>
                         <li>魏晋</li>
@@ -111,12 +159,9 @@
                 </ol>
             </div>
         </main> 
-        <footer align="center">
+        <footer>
             <hr/>
             <p>联系方式：180********<br><a href="https://snevc.cn/" target="_blank">友情链接：遂宁工程职业学院</a></p>
         </footer>
     </body>
 </html>
-<header>
-            <img src="./HTML2.jpg" width="380px" height="80px" align="center">
-</header>
